@@ -19,7 +19,7 @@ section,footer,nav{position:relative;z-index:1}
 nav{position:fixed;top:0;width:100%;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:.9rem 3rem;background:rgba(23,35,77,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .logo{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--green)}
 .logo span{color:var(--cyan)}
-nav ul{display:flex;gap:1.6rem;list-style:none;align-items:center}
+nav ul{display:flex;gap:1.1rem;list-style:none;align-items:center}
 nav a{color:var(--mut);text-decoration:none;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;transition:.2s}
 nav a:hover,nav a.on{color:var(--cyan)}
 .cta{background:linear-gradient(135deg,var(--cyan),var(--green));color:#0b1530!important;padding:.45rem 1rem;border-radius:8px;font-weight:700}
@@ -174,8 +174,8 @@ footer a{color:var(--cyan);text-decoration:none;margin-left:1rem}
 <nav>
   <div class="logo">mansi<span>@</span>cloud:~$</div>
   <ul>
-    <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li>
-    <li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#Mansi_Patil _RedHat">Resume</a></li><li><a href="#contact" class="cta">Hire Me</a></li>
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact" class="cta">Hire Me</a></li>
   </ul>
 </nav>
 
@@ -196,7 +196,7 @@ footer a{color:var(--cyan);text-decoration:none;margin-left:1rem}
       <div class="term-h"><i style="background:#f87171"></i><i style="background:#facc15"></i><i style="background:#4ade80"></i><span>mansi@cloud: ~ (try typing a command)</span></div>
       <div id="out"></div>
       <div class="prompt"><b>mansi@cloud:~$</b><input id="cmd" autocomplete="off" spellcheck="false" aria-label="terminal command"></div>
-      <div class="hint">Try: <button>whoami</button><button>skills</button><button>projects</button><button>certs</button><button>help</button></div>
+      <div class="hint">Try: <button>whoami</button><button>skills</button><button>experience</button><button>projects</button><button>certs</button><button>help</button></div>
     </div>
   </div>
 </section>
@@ -204,7 +204,7 @@ footer a{color:var(--cyan);text-decoration:none;margin-left:1rem}
 <section>
   <div class="wrap" style="padding-top:2rem;padding-bottom:0">
     <div class="stats rv">
-      <div class="stat"><b>3</b><span>Cloud / DevOps projects</span></div>
+      <div class="stat"><b>4</b><span>Cloud / DevOps projects</span></div>
       <div class="stat"><b>2</b><span>AWS certifications</span></div>
       <div class="stat"><b>25+</b><span>Tools &amp; technologies</span></div>
       <div class="stat"><b>A</b><span>B.Sc. CS Grade</span></div>
@@ -262,10 +262,48 @@ footer a{color:var(--cyan);text-decoration:none;margin-left:1rem}
   </div>
 </section>
 
+<section id="experience">
+  <div class="wrap" style="padding-top:0">
+    <div class="rv"><div class="eyebrow">$ cat experience.log</div><h2 class="t" style="margin-bottom:1.6rem">Experience</h2></div>
+    <div class="item rv" style="--c:var(--green)">
+      <small>6 months</small>
+      <h4>DevOps Intern</h4>
+      <p>Hisan Labs · Pune, Maharashtra, India</p>
+      <p style="margin-top:.6rem">Gained hands-on experience in DevOps, AWS, CI/CD automation, Docker, Kubernetes, Terraform and Linux system administration.</p>
+    </div>
+  </div>
+</section>
+
 <section id="projects" style="background:var(--bg2)">
   <div class="wrap">
     <div class="rv"><div class="eyebrow">$ ls ~/projects</div><h2 class="t">Selected Work</h2><p class="sub">Hands-on cloud and DevOps builds, provisioned as code and deployed through automated pipelines.</p></div>
     <div class="pgrid">
+
+      <article class="proj rv" style="--c:var(--pink)">
+        <div class="viz">
+          <svg viewBox="0 0 320 240" fill="none" stroke-width="1.5" font-family="JetBrains Mono,monospace" font-size="10" text-anchor="middle" role="img" aria-label="EventBridge triggers Lambda, which stores findings in DynamoDB and sends SNS alerts">
+            <rect x="10" y="30" width="100" height="40" rx="8" fill="#2a3d85" stroke="#fb923c"/><text x="60" y="54" fill="#f2f6ff">EventBridge</text>
+            <rect x="200" y="30" width="110" height="40" rx="8" fill="#2a3d85" stroke="#f472b6"/><text x="255" y="54" fill="#f2f6ff">Lambda (Python)</text>
+            <rect x="150" y="125" width="80" height="40" rx="8" fill="#2a3d85" stroke="#22d3ee"/><text x="190" y="149" fill="#f2f6ff">DynamoDB</text>
+            <rect x="240" y="125" width="70" height="40" rx="8" fill="#2a3d85" stroke="#4ade80"/><text x="275" y="149" fill="#f2f6ff">SNS alert</text>
+            <rect x="20" y="125" width="100" height="40" rx="8" fill="#2a3d85" stroke="#a78bfa"/><text x="70" y="149" fill="#f2f6ff">Dashboard 🔒</text>
+            <path d="M110 50h90M235 70L190 125M275 70v55M150 145h-30" stroke="#b4c3ea" stroke-dasharray="3 3"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></path>
+            <text x="155" y="40" fill="#b4c3ea">daily</text>
+            <text x="160" y="212" fill="#4ade80">Terraform · GitHub Actions</text>
+          </svg>
+        </div>
+        <div class="pbody">
+          <span class="tag">Serverless · Security &amp; Cost</span>
+          <h3>Serverless AWS Cost &amp; Security Watchdog</h3>
+          <ul>
+            <li>Automated daily AWS security and cost scans with a Python Lambda scheduled by EventBridge.</li>
+            <li>Stored findings in DynamoDB and sent SNS alerts for risky or costly resources.</li>
+            <li>Provisioned with Terraform; token-protected dashboard deployed via GitHub Actions CI/CD.</li>
+          </ul>
+          <div class="tech"><span>AWS Lambda</span><span>Python</span><span>EventBridge</span><span>DynamoDB</span><span>SNS</span><span>Terraform</span><span>GitHub Actions</span></div>
+          <p style="margin-top:1rem"><a class="btn b2" style="padding:.5rem 1rem" href="https://github.com/patilmansi2844/aws-watchdog" target="_blank" rel="noopener">View on GitHub</a></p>
+        </div>
+      </article>
 
       <article class="proj rv" style="--c:var(--orange)">
         <div class="viz">
@@ -452,10 +490,11 @@ const roles=['Cloud Engineer (AWS)','DevOps Engineer','Linux Administrator','Dev
 /* interactive terminal */
 const out=document.getElementById('out'),cmd=document.getElementById('cmd');
 const C={
-help:'<span class="c">Commands:</span> whoami · skills · projects · certs · edu · research · contact · clear',
+help:'<span class="c">Commands:</span> whoami · skills · experience · projects · certs · edu · research · contact · clear',
 whoami:'<span class="g">Mansi Patil</span>\nCS graduate &amp; MCA student · Nashik, India\nTargeting: Cloud · DevOps · Linux/Windows Support',
 skills:'<span class="o">cloud</span>   AWS (VPC, EC2, EKS, S3, IAM, Lambda…), Azure\n<span class="o">iac</span>     Terraform, Checkov\n<span class="o">k8s</span>     Docker, Helm, Kubernetes, ArgoCD\n<span class="o">cicd</span>    Jenkins, GitHub Actions, Trivy, Snyk\n<span class="o">observ</span>  Prometheus, Grafana, CloudWatch, Datadog\n<span class="o">os</span>      Linux/Ubuntu, Windows Server\n<span class="o">script</span>  Python, Bash',
-projects:'1. 3-Tier Web App on AWS (Terraform + Kubernetes)\n2. DevSecOps CI/CD for Streaming App on EKS\n3. Secure CI/CD Pipeline on AWS Free Tier',
+experience:'DevOps Intern · Hisan Labs, Pune (6 months)\nDevOps, AWS, CI/CD, Docker, Kubernetes, Terraform, Linux',
+projects:'1. 3-Tier Web App on AWS (Terraform + Kubernetes)\n2. DevSecOps CI/CD for Streaming App on EKS\n3. Secure CI/CD Pipeline on AWS Free Tier\n4. Serverless AWS Cost &amp; Security Watchdog',
 certs:'✔ AWS Introduction to VPC (Feb 2026)\n✔ AWS Cloud Practitioner Essentials (Jul 2025)',
 edu:'MCA · MET Bhujbal Knowledge City (2025–2027, pursuing)\nB.Sc. CS · Bhonsala Military College (2022–2025, Grade A)',
 research:'OptiCloud: CSP — multi-cloud cost-aware task scheduling\n<span class="o">Status: ONGOING · paper not yet published</span>',
